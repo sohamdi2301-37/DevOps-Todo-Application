@@ -4,3 +4,10 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+
+# Local AWS cluster configuration
+cluster.yaml
+kubeconfig
+.aws/
+*.pem
+*.key
