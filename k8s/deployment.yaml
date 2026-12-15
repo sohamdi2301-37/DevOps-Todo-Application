@@ -18,5 +18,5 @@ spec:
     spec:
       containers:
         - name: devops-todo-capstone
-          image: 782208973324.dkr.ecr.ap-south-1.amazonaws.com/devops-todo-capstone:v2
+          image: 782208973324.dkr.ecr.ap-south-1.amazonaws.com/devops-todo-capstone:v3
           imagePullPolicy: IfNotPresent
